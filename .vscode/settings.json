@@ -1,0 +1,7 @@
+{
+  // Agrega la carpeta del proyecto al PATH de la terminal de VS Code
+  // para poder ejecutar "Instalar" sin escribir la ruta.
+  "terminal.integrated.env.windows": {
+    "PATH": "${workspaceFolder};${env:PATH}"
+  }
+}
